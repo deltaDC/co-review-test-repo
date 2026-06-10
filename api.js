@@ -2,9 +2,6 @@ const http = require("http");
 
 const PORT = 3000;
 
-// BUG: should generate new number per request, but this runs only once.
-// const randomNumber = Math.floor(Math.random() * 100) + 1;
-
 const server = http.createServer((req, res) => {
   const randomNumber = Math.floor(Math.random() * 100) + 1;
   if (req.url === "/random" && req.method === "GET") {
